@@ -1,0 +1,41 @@
+{
+  "name": "lcs-visualizer",
+  "version": "1.0.0",
+  "description": "A dynamic algorithm explorer for the Longest Common Subsequence (LCS) problem, visualized with interactive features.",
+  "main": "src/app.ts",
+  "scripts": {
+    "build": "webpack --mode production",
+    "start": "webpack serve --mode development",
+    "test": "jest"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "jest": "^30.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.26",
+    "@types/react-dom": "^18.3.7",
+    "autoprefixer": "^10.4.21",
+    "css-loader": "^5.0.0",
+    "html-webpack-plugin": "^5.6.4",
+    "postcss": "^8.5.6",
+    "postcss-loader": "^8.2.0",
+    "style-loader": "^2.0.0",
+    "tailwindcss": "^3.4.1",
+    "ts-loader": "^8.0.0",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^4.15.2"
+  },
+  "keywords": [
+    "LCS",
+    "algorithm",
+    "visualization",
+    "WebAssembly"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
